@@ -45,6 +45,10 @@ The comparisons explored the following representational dissimilarity matrices:
 - **EVC:** Early Visual Cortex
 - **NAM:** Navigational Affordance Model / behavioural RDM
 
+## Project Presentation
+
+[View the NeuroCompass project presentation (PDF)](./Neurocompass_Project_Presentation-pdfa-3u.pdf)
+
 ## Notebook
 
 [`DeepLabV3Plus_Navigational_Affordance_RSA.ipynb`](./DeepLabV3Plus_Navigational_Affordance_RSA.ipynb)
